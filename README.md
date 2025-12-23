@@ -13,8 +13,7 @@ lib/
 │   └── api_service.dart   # API service (placeholder)
 ├── utils/
 │   └── constants.dart     # Application constants
-└── widgets/
-    └── custom_button.dart # Custom button widget (placeholder)
+└── widgets/               # Custom widgets (placeholder directory)
 
 test/
 └── widget_test.dart       # Widget tests
@@ -43,6 +42,33 @@ windows/                   # Windows platform code
 ### Running Tests
 
 Run `flutter test` to execute the test suite.
+
+## Git Branch Setup
+
+```bash
+# Make sure you are on main
+git checkout main
+
+# Create dev branch
+git checkout -b dev
+git push -u origin dev
+
+# Go back to main
+git checkout main
+
+# Create staging branch
+git checkout -b staging
+git push -u origin staging
+
+# Go back to main
+git checkout main
+
+# Create prod branch
+git checkout -b prod
+git push -u origin prod
+
+git branch -a
+```
 
 ## Features
 
